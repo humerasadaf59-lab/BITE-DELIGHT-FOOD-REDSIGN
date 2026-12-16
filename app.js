@@ -1,5 +1,5 @@
 (() => {
-  const WHATSAPP = "923398848074", FREE_AT = 750;
+  const WHATSAPP = "923022088407", FREE_AT = 750;
   const U = id => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=700&q=75`;
   /* Image lookup order: images/<slug>.jpg (your own photo) -> Unsplash photo -> branded placeholder.
      To use your own photo, save it as images/<slug>.jpg (slug shown below) and it takes priority. */
